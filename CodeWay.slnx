@@ -1,0 +1,16 @@
+<Solution>
+  <Folder Name="/Core/">
+    <Project Path="CodeWay.Application/CodeWay.Application.csproj" />
+    <Project Path="CodeWay.Domain/CodeWay.Domain.csproj" />
+  </Folder>
+  <Folder Name="/Infrastructure/">
+    <Project Path="CodeWay.Infrastructure/CodeWay.Infrastructure.csproj" />
+  </Folder>
+  <Folder Name="/Persentation/">
+    <Project Path="CodeWay.ReactClient/codeway.Reactclient.esproj">
+      <Build />
+      <Deploy />
+    </Project>
+    <Project Path="CodeWay.Server/CodeWay.Server.csproj" />
+  </Folder>
+</Solution>
